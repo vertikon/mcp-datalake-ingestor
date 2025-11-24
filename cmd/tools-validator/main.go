@@ -7,7 +7,7 @@ import (
 	"fmt"
 	"os"
 
-	"github.com/vertikon/mcp-hulk/tools/validators"
+	"github.com/vertikon/mcp-datalake-ingestor/tools/validators"
 )
 
 func main() {

@@ -7,12 +7,12 @@ import (
 
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/mock"
-	"github.com/vertikon/mcp-hulk/internal/application/dtos"
-	"github.com/vertikon/mcp-hulk/internal/domain/entities"
-	"github.com/vertikon/mcp-hulk/internal/domain/repositories"
-	"github.com/vertikon/mcp-hulk/internal/domain/value_objects"
-	"github.com/vertikon/mcp-hulk/internal/mcp/generators"
-	"github.com/vertikon/mcp-hulk/internal/mcp/validators"
+	"github.com/vertikon/mcp-datalake-ingestor/internal/application/dtos"
+	"github.com/vertikon/mcp-datalake-ingestor/internal/domain/entities"
+	"github.com/vertikon/mcp-datalake-ingestor/internal/domain/repositories"
+	"github.com/vertikon/mcp-datalake-ingestor/internal/domain/value_objects"
+	"github.com/vertikon/mcp-datalake-ingestor/internal/mcp/generators"
+	"github.com/vertikon/mcp-datalake-ingestor/internal/mcp/validators"
 )
 
 // MockMCPRepository is a mock implementation of MCPRepository

@@ -7,8 +7,8 @@ import (
 	"net"
 	"time"
 
-	"github.com/vertikon/mcp-hulk/internal/interfaces/grpc/interceptors"
-	"github.com/vertikon/mcp-hulk/pkg/logger"
+	"github.com/vertikon/mcp-datalake-ingestor/internal/interfaces/grpc/interceptors"
+	"github.com/vertikon/mcp-datalake-ingestor/pkg/logger"
 	"go.uber.org/zap"
 	"google.golang.org/grpc"
 	"google.golang.org/grpc/keepalive"
